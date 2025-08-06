@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Register Form</title>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="./style.css" />
+        <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="header" id="formTitle">Register Form</div>
+            <div class="error-messages" id="errorMessages" style="display: none; color: #dc3545; margin-bottom: 20px;"></div>
+
+            <div class="form-input">
+                <div class="header-form">Firstname</div>
+                <input name="firstname" type="text" />
+            </div>
+
+            <div class="form-input">
+                <div class="header-form">Lastname</div>
+                <input name="lastname" type="text" />
+            </div>
+
+            <div class="form-input">
+                <div class="header-form">Age</div>
+                <input name="age" type="number" min="0" max="100" />
+            </div>
+
+            <div class="form-input gender">
+                <div class="header-form">Gender</div>
+                <div class="flex">
+                    <div>
+                        <input name="gender" type="radio" value="male" /> Male
+                    </div>
+                    <div>
+                        <input name="gender" type="radio" value="female" />
+                        Female
+                    </div>
+                    <div>
+                        <input
+                            name="gender"
+                            type="radio"
+                            value="prefer_not_to_say"
+                        />
+                        Not to Say
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-input">
+                <div class="header-form">Interest</div>
+                <div>
+                    <input name="interest" type="checkbox" value="หนังสือ" />
+                    หนังสือ
+                </div>
+                <div>
+                    <input name="interest" type="checkbox" value="วิดีโอเกม" />
+                    วิดีโอเกม
+                </div>
+                <div>
+                    <input name="interest" type="checkbox" value="การเมือง" />
+                    การเมือง
+                </div>
+            </div>
+
+            <div class="form-input">
+                <div class="header-form">Description</div>
+                <textarea name="description"></textarea>
+            </div>
+
+            <div class="form-input center">
+                <a href="https://shopee.com">T&C</a>
+            </div>
+
+            <div class="center">
+                <button onclick="submitData()" class="button" id="submitBtn">Submit</button>
+                <a href="user.html" class="button" style="background-color: #6c757d; margin-left: 10px; text-decoration: none; display: inline-block; padding: 12px 30px;">View Users</a>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+        <script src="./index.js"></script>
+    </body>
+</html>
